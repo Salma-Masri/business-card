@@ -30,7 +30,7 @@ class BusinessCard extends StatelessWidget {
                   ),
                 ) ,
               ),
-              Text('Salma Al-Masri', style: TextStyle(
+              Text('Salma Al Masri', style: TextStyle(
                 color: Colors.white,
                 fontSize: 25,
                 fontFamily: 'Pacifico',
